@@ -2,8 +2,6 @@
 
 ## 1. rf-sales-flow-api
 
-___
-
 Create docker-composer.yml:
 
 ```yml
@@ -69,8 +67,6 @@ FSP_API_TOKEN=
 
 ## 2. Run rf-financialtransaction
 
-___
-
 Create Database rf_payment
 Create VS Code Config to Run Project with Debug mode:
 
@@ -106,8 +102,6 @@ Press `F5` to run.
 
 ## 3. Run rf-lead
 
-___
-
 Create Database rf_lead
 
 Run `migrations` in `sql` folder.
@@ -141,8 +135,6 @@ Create VS Code Config to Run Project with Debug mode:
 Press `F5` to run.
 
 ## 4. BFF API
-
-___
 
 - [x] Apply/Revert Voucher
 - [x] Payment Integrate
